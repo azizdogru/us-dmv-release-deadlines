@@ -1,36 +1,28 @@
-# US DMV Notice of Transfer & Release of Liability Deadlines (50 States + D.C.)
+# US Vehicle Sale & Release of Liability Handbook (50 States + D.C.)
 
-An open-source, MIT-licensed structured dataset covering all **51 US motor vehicle jurisdictions** (50 states + Washington, D.C.) for private vehicle sale reporting deadlines, statutory citations, official state form numbers, license plate retention rules, and title notarization requirements.
+A plain-English consumer reference handbook covering private vehicle sale reporting deadlines, official DMV transfer notice forms, license plate removal rules, and title notarization requirements across all **51 US jurisdictions** (50 states + Washington, D.C.).
 
-Maintained as structured public reference data by [DMVReleaseForm.com](https://dmvreleaseform.com) — you can also browse the interactive state deadline matrix at [DMV Deadlines by State](https://dmvreleaseform.com/dmv-deadlines-by-state).
-
----
-
-## Why This Dataset Exists
-
-When selling a car, truck, or motorcycle privately in the United States, state filing windows vary dramatically — from **5 calendar days** in California (`Cal. Veh. Code § 5602`) and **5 business days** in Washington (`RCW 46.12.650`) to **30 days** in Texas (`Tex. Transp. Code § 501.147`) and Florida (`Fla. Stat. § 319.22`), and **45 days** in South Carolina. License plate rules also diverge between **plate-to-owner** states (most states, including KY, OK, TX seller protection) and **plate-to-vehicle** states (CA, MN, OR).
-
-This repository provides clean JSON, CSV, and JavaScript/TypeScript bindings for legaltech builders, civic developers, and automotive marketplaces.
+Maintained as a public consumer reference by [DMVReleaseForm.com](https://dmvreleaseform.com) — you can also view the interactive deadline finder at [DMV Deadlines by State](https://dmvreleaseform.com/dmv-deadlines-by-state).
 
 ---
 
-## Dataset Formats
+## Topic Guides
 
-* JSON: [`data/dmv-release-deadlines.json`](./data/dmv-release-deadlines.json)
-* CSV: [`data/dmv-release-deadlines.csv`](./data/dmv-release-deadlines.csv)
-* CommonJS / TypeScript definitions: [`index.js`](./index.js) & [`index.d.ts`](./index.d.ts)
+* [License Plate Rules, Toll Tickets & Parking Liability After a Private Sale](./guides/license-plate-and-toll-liability.md)
+* [Title Notarization, Odometer Disclosure & Proof-of-Sale Records](./guides/notarized-title-and-odometer-rules.md)
 
-### Quick Usage (Node.js)
+---
 
-```js
-const { getStateDmvRule, listStatesByDeadline } = require("./index");
+## Why Private Car Sellers Need a Release of Liability
 
-console.log(getStateDmvRule("california"));
-// => { statutoryDeadlineDays: 5, officialFormDesignation: "Form REG 138 ...", ... }
+Signing the title and handing over the keys does **not** automatically remove a seller's name from state registration, toll, or impound records until the buyer registers the vehicle or the seller files a **Notice of Transfer / Release of Liability (NRL)** with the state motor vehicle agency.
 
-console.log(listStatesByDeadline(7).map((s) => s.state));
-// => States with <= 7-day statutory transfer deadlines
-```
+Statutory reporting deadlines vary widely across the United States:
+* **5-Day Strict States:** California (`5` days, `Cal. Veh. Code §§ 5602, 5900`), Colorado (`5` days), Nevada (`5` days), Washington (`5` days, `RCW 46.12.650`), and the District of Columbia (`5` days).
+* **7–15 Day States:** Including Massachusetts (`7` days), Mississippi (`7` days), Oregon (`10` days), Texas (`30` days), and Florida (`30` days).
+* **Up to 45 Days:** South Carolina and South Dakota (`45` days).
+
+Filing promptly within your state's statutory window protects the seller against post-sale toll violations, red-light camera tickets, parking citations, towing/storage liens, and accident liability claims.
 
 ---
 
@@ -94,4 +86,4 @@ console.log(listStatesByDeadline(7).map((s) => s.state));
 
 ## Disclaimer & License
 
-Released under the [MIT License](./LICENSE). This dataset is provided strictly for informational and software development purposes and does not constitute legal advice. Verify county-level tag office procedures with your state Department of Motor Vehicles or [DMVReleaseForm.com](https://dmvreleaseform.com/about) before filing.
+Published under the [MIT License](./LICENSE). This handbook is provided strictly for general informational purposes and does not constitute legal advice. Confirm county tag office procedures directly with your state motor vehicle agency or review state-specific requirements at [DMVReleaseForm.com](https://dmvreleaseform.com/about) before filing.
