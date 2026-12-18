@@ -1,0 +1,461 @@
+[
+  {
+    "State": "Alabama",
+    "Deadline": "10 days",
+    "Official Form": "Form MVT 5-13 (Notice of Sale)",
+    "Governing Statute": "Ala. Code § 32-8-44",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://alison.legislature.state.al.us/code-of-alabama"
+  },
+  {
+    "State": "Alaska",
+    "Deadline": "10 days",
+    "Official Form": "Form 824 (Notice of Transfer of Pending Lien)",
+    "Governing Statute": "Alaska Stat. § 28.10.271",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.akleg.gov/basis/statutes.asp"
+  },
+  {
+    "State": "Arizona",
+    "Deadline": "10 days",
+    "Official Form": "Form 96-0175 (Sold Notice)",
+    "Governing Statute": "A.R.S. § 28-2058",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://www.azleg.gov/arstitle/"
+  },
+  {
+    "State": "Arkansas",
+    "Deadline": "10 days",
+    "Official Form": "Form 10-381 (Notice of Transfer of Ownership)",
+    "Governing Statute": "Ark. Code § 27-14-913",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.arkleg.state.ar.us/"
+  },
+  {
+    "State": "California",
+    "Deadline": "5 days",
+    "Official Form": "Form REG 138 (Notice of Transfer and Release of Liability)",
+    "Governing Statute": "Cal. Veh. Code §§ 5602, 5900",
+    "License Plate Rule": "Stays with vehicle",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://leginfo.legislature.ca.gov/faces/codes.xhtml"
+  },
+  {
+    "State": "Colorado",
+    "Deadline": "5 days",
+    "Official Form": "Form DR 2489 (Notice of Transfer / Bill of Sale)",
+    "Governing Statute": "C.R.S. § 42-6-109",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes"
+  },
+  {
+    "State": "Connecticut",
+    "Deadline": "10 days",
+    "Official Form": "Form H-31 (Bill of Sale & Notice of Transfer)",
+    "Governing Statute": "Conn. Gen. Stat. § 14-16",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.cga.ct.gov/current/pub/titles.htm"
+  },
+  {
+    "State": "Delaware",
+    "Deadline": "30 days",
+    "Official Form": "Form MV-212 (Notice of Sale & Assignment of Title)",
+    "Governing Statute": "21 Del. C. § 2506",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://delcode.delaware.gov/"
+  },
+  {
+    "State": "Florida",
+    "Deadline": "30 days",
+    "Official Form": "Form HSMV 82050 (Notice of Sale and/or Bill of Sale)",
+    "Governing Statute": "Fla. Stat. § 319.22(2)",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "http://www.leg.state.fl.us/statutes/"
+  },
+  {
+    "State": "Georgia",
+    "Deadline": "10 days",
+    "Official Form": "Form T-107 (Notice of Transfer & Affidavit)",
+    "Governing Statute": "O.C.G.A. § 40-3-32",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.legis.ga.gov/"
+  },
+  {
+    "State": "Hawaii",
+    "Deadline": "10 days",
+    "Official Form": "Form CS-L(MVR) 53 (Notice of Transfer)",
+    "Governing Statute": "Haw. Rev. Stat. § 286-52",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.capitol.hawaii.gov/hrscurrent/"
+  },
+  {
+    "State": "Idaho",
+    "Deadline": "10 days",
+    "Official Form": "Form ITD 3120 (Notice of Release of Liability)",
+    "Governing Statute": "Idaho Code § 49-509",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://legislature.idaho.gov/statutesrules/idstat/"
+  },
+  {
+    "State": "Illinois",
+    "Deadline": "20 days",
+    "Official Form": "Form VSD-703 (Seller Report of Sale)",
+    "Governing Statute": "625 ILCS 5/3-112",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.ilga.gov/legislation/ilcs/ilcs.asp"
+  },
+  {
+    "State": "Indiana",
+    "Deadline": "30 days",
+    "Official Form": "Form 44237 (Bill of Sale & Liability Notification)",
+    "Governing Statute": "Ind. Code § 9-17-3-3",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://iga.in.gov/laws/2025/ic/titles/1"
+  },
+  {
+    "State": "Iowa",
+    "Deadline": "30 days",
+    "Official Form": "Form 411107 (Notice of Sale of Motor Vehicle)",
+    "Governing Statute": "Iowa Code § 321.49",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.legis.iowa.gov/law/statutory"
+  },
+  {
+    "State": "Kansas",
+    "Deadline": "10 days",
+    "Official Form": "Form TR-216 (Seller’s Notification of Sale)",
+    "Governing Statute": "Kan. Stat. Ann. § 8-135",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.kslegislature.gov/li/statute/"
+  },
+  {
+    "State": "Kentucky",
+    "Deadline": "15 days",
+    "Official Form": "Form TC 96-182 (Application for Title/Registration & Seller Statement)",
+    "Governing Statute": "KRS 186A.215",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://apps.legislature.ky.gov/law/statutes/"
+  },
+  {
+    "State": "Louisiana",
+    "Deadline": "15 days",
+    "Official Form": "Form DPSMV 1697 (Notice of Vehicle Transfer)",
+    "Governing Statute": "La. R.S. § 32:705",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://www.legis.la.gov/"
+  },
+  {
+    "State": "Maine",
+    "Deadline": "14 days",
+    "Official Form": "Form MVT-16 (Notice of Transfer of Ownership)",
+    "Governing Statute": "29-A M.R.S. § 653",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://legislature.maine.gov/statutes/"
+  },
+  {
+    "State": "Maryland",
+    "Deadline": "30 days",
+    "Official Form": "Form VR-181 (Notice of Transfer & Bill of Sale)",
+    "Governing Statute": "Md. Code, Transp. § 13-113",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes"
+  },
+  {
+    "State": "Massachusetts",
+    "Deadline": "7 days",
+    "Official Form": "RMV Bill of Sale & Registration Cancellation Form",
+    "Governing Statute": "Mass. Gen. Laws ch. 90D, § 15",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://malegislature.gov/Laws/GeneralLaws"
+  },
+  {
+    "State": "Michigan",
+    "Deadline": "10 days",
+    "Official Form": "Form TR-208 (Notice of Abandonment & Sale Record)",
+    "Governing Statute": "MCL 257.240",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.legislature.mi.gov/"
+  },
+  {
+    "State": "Minnesota",
+    "Deadline": "10 days",
+    "Official Form": "Form PS2000 (Report of Sale)",
+    "Governing Statute": "Minn. Stat. § 168A.10",
+    "License Plate Rule": "Stays with vehicle",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.revisor.mn.gov/statutes/"
+  },
+  {
+    "State": "Mississippi",
+    "Deadline": "7 days",
+    "Official Form": "Form 78-015 (Fast Track Assignment & Transfer)",
+    "Governing Statute": "Miss. Code § 63-21-31",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.legislature.ms.gov/"
+  },
+  {
+    "State": "Missouri",
+    "Deadline": "30 days",
+    "Official Form": "Form 5049 (Notice of Sale)",
+    "Governing Statute": "Mo. Rev. Stat. § 301.196",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://revisor.mo.gov/main/Home.aspx"
+  },
+  {
+    "State": "Montana",
+    "Deadline": "20 days",
+    "Official Form": "Form MV-24 (Notice of Security Interest / Sale)",
+    "Governing Statute": "Mont. Code Ann. § 61-3-220",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://leg.mt.gov/bills/mca/"
+  },
+  {
+    "State": "Nebraska",
+    "Deadline": "30 days",
+    "Official Form": "Form DMV-06 (Notification of Vehicle Sale)",
+    "Governing Statute": "Neb. Rev. Stat. § 60-149",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://nebraskalegislature.gov/laws/statutes.php"
+  },
+  {
+    "State": "Nevada",
+    "Deadline": "5 days",
+    "Official Form": "Form VP-104 (Bill of Sale & Release of Liability)",
+    "Governing Statute": "NRS 482.399",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.leg.state.nv.us/NRS/"
+  },
+  {
+    "State": "New Hampshire",
+    "Deadline": "10 days",
+    "Official Form": "Form TDMV 22A (Notice of Sale)",
+    "Governing Statute": "N.H. Rev. Stat. § 261:14",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.gencourt.state.nh.us/rsa/html/indexes/default.html"
+  },
+  {
+    "State": "New Jersey",
+    "Deadline": "10 days",
+    "Official Form": "NJMVC Universal Title Transfer Notice",
+    "Governing Statute": "N.J.S.A. 39:10-9",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.njleg.state.nj.us/"
+  },
+  {
+    "State": "New Mexico",
+    "Deadline": "30 days",
+    "Official Form": "Form MVD-10048 (Notice of Vehicle Sold)",
+    "Governing Statute": "N.M. Stat. Ann. § 66-3-101",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.nmlegis.gov/"
+  },
+  {
+    "State": "New York",
+    "Deadline": "10 days",
+    "Official Form": "Form MV-912 (Vehicle Bill of Sale & Statement of Transaction)",
+    "Governing Statute": "N.Y. Veh. & Traf. Law § 420",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.nysenate.gov/legislation/laws/CONSOLIDATED"
+  },
+  {
+    "State": "North Carolina",
+    "Deadline": "28 days",
+    "Official Form": "Form MVR-180 (Notice of Transfer of Vehicle)",
+    "Governing Statute": "N.C. Gen. Stat. § 20-72",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://www.ncleg.gov/Laws/GeneralStatutes"
+  },
+  {
+    "State": "North Dakota",
+    "Deadline": "30 days",
+    "Official Form": "Form SFN 2872 (Notice of Transfer of Vehicle)",
+    "Governing Statute": "N.D. Cent. Code § 39-05-17",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://ndlegis.gov/general-information/north-dakota-century-code"
+  },
+  {
+    "State": "Ohio",
+    "Deadline": "30 days",
+    "Official Form": "Form BMV 3774 (Customer Request to Cancel Vehicle Registration)",
+    "Governing Statute": "Ohio Rev. Code § 4505.03",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://codes.ohio.gov/"
+  },
+  {
+    "State": "Oklahoma",
+    "Deadline": "30 days",
+    "Official Form": "Form 773 (Notice of Transfer of Ownership)",
+    "Governing Statute": "47 Okla. Stat. § 1107",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://www.oklegislature.gov/"
+  },
+  {
+    "State": "Oregon",
+    "Deadline": "10 days",
+    "Official Form": "Form 735-6890 (Notice of Sale or Transfer of a Vehicle)",
+    "Governing Statute": "ORS 803.112",
+    "License Plate Rule": "Stays with vehicle",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.oregonlegislature.gov/bills_laws/Pages/ORS.aspx"
+  },
+  {
+    "State": "Pennsylvania",
+    "Deadline": "10 days",
+    "Official Form": "Form MV-4ST (Vehicle Sales and Use Tax Return / Transfer Record)",
+    "Governing Statute": "75 Pa.C.S. § 1111",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://www.legis.state.pa.us/"
+  },
+  {
+    "State": "Rhode Island",
+    "Deadline": "10 days",
+    "Official Form": "Form T-334 (Notice of Sale)",
+    "Governing Statute": "R.I. Gen. Laws § 31-4-1",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://webserver.rilegislature.gov/Statutes/"
+  },
+  {
+    "State": "South Carolina",
+    "Deadline": "45 days",
+    "Official Form": "Form 416 (Notice of Vehicle Sold)",
+    "Governing Statute": "S.C. Code Ann. § 56-19-360",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.scstatehouse.gov/code/statmast.php"
+  },
+  {
+    "State": "South Dakota",
+    "Deadline": "45 days",
+    "Official Form": "Form MV-2200 (Seller’s Report of Sale)",
+    "Governing Statute": "SDCL 32-3-26",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://sdlegislature.gov/Statutes/Codified_Laws"
+  },
+  {
+    "State": "Tennessee",
+    "Deadline": "30 days",
+    "Official Form": "Form RV-F1315801 (Notice of Sale of a Motor Vehicle)",
+    "Governing Statute": "Tenn. Code Ann. § 55-4-101",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://www.capitol.tn.gov/"
+  },
+  {
+    "State": "Texas",
+    "Deadline": "30 days",
+    "Official Form": "Form VTR-346 (Texas Motor Vehicle Transfer Notification)",
+    "Governing Statute": "Tex. Transp. Code § 501.147",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://statutes.capitol.texas.gov/"
+  },
+  {
+    "State": "Utah",
+    "Deadline": "10 days",
+    "Official Form": "Form TC-839 (Notice of Sale)",
+    "Governing Statute": "Utah Code § 41-1a-701",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://le.utah.gov/xcode/code.html"
+  },
+  {
+    "State": "Vermont",
+    "Deadline": "10 days",
+    "Official Form": "Form VD-119 (Vehicle Transfer & Tax Form)",
+    "Governing Statute": "23 V.S.A. § 2023",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://legislature.vermont.gov/statutes/"
+  },
+  {
+    "State": "Virginia",
+    "Deadline": "10 days",
+    "Official Form": "Form SUT-1 (Vehicle Transfer Notification)",
+    "Governing Statute": "Va. Code Ann. § 46.2-618",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://lis.virginia.gov/"
+  },
+  {
+    "State": "Washington",
+    "Deadline": "5 days",
+    "Official Form": "Form TD-420-040 (Vehicle Report of Sale)",
+    "Governing Statute": "RCW 46.12.650",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://app.leg.wa.gov/rcw/"
+  },
+  {
+    "State": "West Virginia",
+    "Deadline": "10 days",
+    "Official Form": "Form DMV-4-TR (Notice of Vehicle Transfer)",
+    "Governing Statute": "W. Va. Code § 17A-4-1",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://code.wvlegislature.gov/"
+  },
+  {
+    "State": "Wisconsin",
+    "Deadline": "30 days",
+    "Official Form": "Form MV2459 (Seller’s Notification of Sale)",
+    "Governing Statute": "Wis. Stat. § 342.15",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://legis.wisconsin.gov/"
+  },
+  {
+    "State": "Wyoming",
+    "Deadline": "30 days",
+    "Official Form": "Form MV-600 (Notice of Sale)",
+    "Governing Statute": "Wyo. Stat. § 31-2-104",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Required on title",
+    "Primary Source": "https://www.wyoleg.gov/StateStatutes/StatutesConstitution"
+  },
+  {
+    "State": "District of Columbia",
+    "Deadline": "5 days",
+    "Official Form": "DC DMV Notice of Transfer & Tag Surrender Certificate",
+    "Governing Statute": "D.C. Mun. Regs. tit. 18, § 411",
+    "License Plate Rule": "Seller removes plate",
+    "Title Notarization": "Not required for NRL",
+    "Primary Source": "https://code.dccouncil.gov/"
+  }
+]
