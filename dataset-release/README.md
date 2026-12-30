@@ -2,14 +2,15 @@
 
 A plain-English consumer reference handbook covering private vehicle sale reporting deadlines, official DMV transfer notice forms, license plate removal rules, and title notarization requirements across all **51 US jurisdictions** (50 states + Washington, D.C.).
 
-Maintained as a public consumer reference by [DMVReleaseForm.com](https://dmvreleaseform.com) — you can also view the interactive deadline finder at [DMV Deadlines by State](https://dmvreleaseform.com/dmv-deadlines-by-state).
+Maintained as a public consumer reference by [DMVReleaseForm.com](https://dmvreleaseform.com). You can also browse the full state-by-state table and statutory filing rules at [DMV Release of Liability Laws by State](https://dmvreleaseform.com/dmv-release-laws-by-state) or read practical seller checklists in the [DMV Seller Guides](https://dmvreleaseform.com/guides).
 
 ---
 
-## Topic Guides
+## Included Dataset Files
 
-* [License Plate Rules, Toll Tickets & Parking Liability After a Private Sale](./guides/license-plate-and-toll-liability.md)
-* [Title Notarization, Odometer Disclosure & Proof-of-Sale Records](./guides/notarized-title-and-odometer-rules.md)
+* `us-dmv-release-deadlines-2026-2027.csv` (51 jurisdictions in tabular CSV format)
+* `us-dmv-release-deadlines-2026-2027.json` (51 jurisdictions in structured JSON format)
+* `LICENSE` (MIT License)
 
 ---
 
@@ -19,8 +20,8 @@ Signing the title and handing over the keys does **not** automatically remove a 
 
 Statutory reporting deadlines vary widely across the United States:
 * **5-Day Strict States:** California (`5` days, `Cal. Veh. Code §§ 5602, 5900`), Colorado (`5` days), Nevada (`5` days), Washington (`5` days, `RCW 46.12.650`), and the District of Columbia (`5` days).
-* **7–15 Day States:** Including Massachusetts (`7` days), Mississippi (`7` days), Oregon (`10` days), Texas (`30` days), and Florida (`30` days).
-* **Up to 45 Days:** South Carolina and South Dakota (`45` days).
+* **7 to 15-Day States:** Including Massachusetts (`7` days), Mississippi (`7` days), Oregon (`10` days), Maine (`14` days), Kentucky (`15` days), and Louisiana (`15` days).
+* **20 to 45-Day States:** Including Illinois (`20` days), Texas (`30` days), Florida (`30` days), Missouri (`30` days), South Carolina (`45` days), and South Dakota (`45` days).
 
 Filing promptly within your state's statutory window protects the seller against post-sale toll violations, red-light camera tickets, parking citations, towing/storage liens, and accident liability claims.
 
