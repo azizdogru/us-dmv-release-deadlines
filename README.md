@@ -1,5 +1,7 @@
 # US Vehicle Sale & Release of Liability Handbook (50 States + D.C.)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25784999.svg)](https://doi.org/10.5281/zenodo.25784999)
+
 A plain-English consumer reference handbook covering private vehicle sale reporting deadlines, official DMV transfer notice forms, license plate removal rules, and title notarization requirements across all **51 US jurisdictions** (50 states + Washington, D.C.).
 
 Maintained as a public consumer reference by [DMVReleaseForm.com](https://dmvreleaseform.com). You can also browse the full state-by-state table and statutory filing rules at [DMV Release of Liability Laws by State](https://dmvreleaseform.com/dmv-release-laws-by-state) or read practical seller checklists in the [DMV Seller Guides](https://dmvreleaseform.com/guides).
@@ -12,6 +14,8 @@ Machine-readable copies of the 51-jurisdiction statutory dataset are available u
 
 * [`dataset-release/us-dmv-release-deadlines-2026-2027.csv`](./dataset-release/us-dmv-release-deadlines-2026-2027.csv) (51 jurisdictions: state, statutory deadline, official form name, governing statute, plate rule, title notarization rule, primary legislature URL)
 * [`dataset-release/us-dmv-release-deadlines-2026-2027.json`](./dataset-release/us-dmv-release-deadlines-2026-2027.json) (structured JSON array of all 51 jurisdictions)
+* **Zenodo Archival Record (CERN DOI):** https://zenodo.org/records/25784999 (`DOI: 10.5281/zenodo.25784999`)
+* **Kaggle Datasets Mirror:** https://www.kaggle.com/datasets/azizdoru/us-50-state-dmv-release-of-liability-deadlines
 
 ---
 
@@ -97,7 +101,7 @@ Filing promptly within your state's statutory window protects the seller against
 
 If you reuse this dataset in consumer guides, research, or auto-insurance documentation, please cite:
 
-> Dogru, A. (2026). *US Vehicle Sale & DMV Release of Liability Deadlines Dataset (50 States + D.C.)*. DMVReleaseForm.com. https://dmvreleaseform.com/dmv-release-laws-by-state
+> Dogru, A. (2026). *US Vehicle Sale & DMV Release of Liability Deadlines Dataset (50 States + D.C.)* (v2026.12.1). Zenodo / DMVReleaseForm.com. https://doi.org/10.5281/zenodo.25784999 | https://dmvreleaseform.com/dmv-release-laws-by-state
 
 ---
 
